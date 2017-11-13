@@ -13,4 +13,4 @@ There are several controllers, each protected in it's own way by different annot
 
 ### Data persistence
 
-The resources are held in a MySQL 5.6 server. `Users` with a one-to-one relationship to an `Account`, which holds relevant information like transactions and beneficiaries (it's just transactions for now though -13/11/2017). 
+The resources are held in a MySQL 5.7.19 Community server. `Users` with a one-to-one relationship to an `Account`, which holds relevant information like transactions and beneficiaries (it's just transactions for now though -13/11/2017). 
